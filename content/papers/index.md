@@ -3,6 +3,7 @@ date = '2025-10-04T23:55:30+09:00'
 draft = false
 title = '主な研究成果'
 +++
+* Gengo Suzuki, Moe Adachi: Within-Eojeol Vocal Breaks in K-pop: An Exploratory Case Study of Songs Produced by WOOZI of SEVENTEEN, APSIPA Transactions on Signal and Information Processing (2026, accepted). DOI: 10.1108/ATSIP-07-2026-0048
 * 鈴木源吾: スケールパラメータ可変なオクターブ重み付き音楽特徴量 ―Besov 型ノルムに基づく定式化とパイプオルガンによる事例分析―, 日本音響学会 音楽音響研究会資料 (2026)
 * 鈴木源吾: ピッチ偏差の三軸分解による Sprechstimme 解釈差の可視化 ―Schoenberg《月に憑かれたピエロ》No.7 の事例分析―, 日本音楽知覚認知学会 2026年度秋季研究発表会 資料集, JSMPC2026(2)-13 (2026)
 * 鈴木源吾: クラリネット奏者の楽章間コントラストパターンに基づく類似度分析, 情報処理学会研究報告 音楽情報科学(MUS), 第147回研究発表会 (2026)
